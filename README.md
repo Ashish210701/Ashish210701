@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D19,50:102C50,100:087CA7&height=180&section=header&text=ASHISH%20YADAV&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=JAVA%20FULL%20STACK%20DEVELOPER&descSize=16&descColor=48D6FF&descAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D19,50:102C50,100:087CA7&height=180&section=header&text=ASHISH%20YADAV&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=16&descColor=48D6FF&descAlignY=65"/>
 
 <a href="https://github.com/Ashish210701">
 <img src="https://img.shields.io/badge/GITHUB-Ashish210701-101827?style=for-the-badge&logo=github&logoColor=white"/>
