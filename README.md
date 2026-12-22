@@ -5,7 +5,7 @@
 <a href="https://github.com/Ashish210701">
 <img src="https://img.shields.io/badge/GITHUB-Ashish210701-101827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/badge/ROLE-JAVA%20FULL%20STACK-087CA7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ROLE-PYTHON%20FULL%20STACK-087CA7?style=for-the-badge"/>
 <img src="https://komarev.com/ghpvc/?username=Ashish210701&style=for-the-badge&color=087CA7&label=PROFILE+VIEWS"/>
 
 </div>
