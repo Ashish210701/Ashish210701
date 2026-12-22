@@ -15,7 +15,7 @@
 01 — WHO AM I?
 Turning ideas into applications. Building with purpose.
 
-Hello! I'm Ashish Yadav, a Java Full Stack Developer passionate about technology, software development and creating useful digital experiences.
+Hello! I'm Ashish Yadav, a Python Full Stack Developer passionate about technology, software development and creating useful digital experiences.
 
 💻 Interested in full stack and web development.
 🚀 Exploring modern programming technologies.
@@ -30,7 +30,7 @@ Hello! I'm Ashish Yadav, a Java Full Stack Developer passionate about technology
 
 PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=java,python,javascript&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,javascript&theme=dark" />
 
 FRONTEND DEVELOPMENT
 
