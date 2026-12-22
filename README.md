@@ -137,3 +137,33 @@ text
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:123B69,100:0D1117&height=100&section=footer" width="100%" />
 
 </div>
+
+const ashish = {
+    name: "Ashish Yadav",
+    username: "Ashish210701",
+    role: "Java Full Stack Developer",
+    interests: [
+        "Full Stack Development",
+        "Web Development",
+        "Problem Solving",
+        "Software Engineering"
+    ],
+    currentlyLearning: "Building better applications",
+    goal: "Create impactful software solutions",
+    motto: "Code. Learn. Build. Repeat."
+};
+
+
+                  ASHISH YADAV
+                       |
+             FULL STACK DEVELOPMENT
+                       |
+          +------------+------------+
+          |            |            |
+       FRONTEND      BACKEND      DATABASE
+          |            |            |
+        React         Java         MySQL
+      JavaScript     Python
+       HTML
+        CSS
+
