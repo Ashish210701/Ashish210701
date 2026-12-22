@@ -53,9 +53,9 @@ bash
 
 └─$ cat developer_profile.txt
 
-   Role       : Java Full Stack Developer
+   Role       : Python Full Stack Developer
    Focus      : Web Development
-   Languages  : Java, Python, JavaScript
+   Languages  : Python, JavaScript
    Frontend   : React, HTML, CSS
    Database   : MySQL
    Tools      : Git, GitHub
